@@ -1,0 +1,7 @@
+# Secrets (TOKEN, KEY, TUNNEL_TOKEN)
+.env
+
+# Runtime data
+beszel_data/
+beszel_agent_data/
+beszel_socket/
